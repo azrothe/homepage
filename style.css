@@ -1,3 +1,21 @@
+@font-face {
+  font-family: "roboto";
+  src:
+    url("fonts/Roboto-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "playfair-display";
+  src:
+    url("fonts/PlayfairDisplay-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -41,21 +59,33 @@ h1, h2, h3, h4, h5, h6 {
     isolation: isolate;
 }
 
+body {
+    font-family: 'roboto', sans-serif;
+}
+
 .diagonal {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding-top: 0.02px;
-    min-height: 700px;
-    background:linear-gradient(350deg, white, white 35%, rgb(175 175 175 / 0.5) 36%, #088FB0 36%, #088FB0);
+    min-height: 800px;
+    background:linear-gradient(350deg, white, white 30%, rgb(175 175 175 / 0.5) 31%, #088FB0 31%, #088FB0);
 }
 
 .picture {
     z-index: 1;
+    position: relative;
+    text-align: center;
     min-height: 600px;
     width: 500px;
-    background-color: violet;
     box-shadow:10px 5px 5px rgb(175 175 175 / 0.2);
+}
+
+.picture-name {
+    position: absolute;
+    bottom: 8px;
+    left: 16px;
+    font-size: 4rem;
+    font-family: 'playfair-display', serif;
 }
 
 .text-box {
@@ -65,13 +95,14 @@ h1, h2, h3, h4, h5, h6 {
     margin-left: -10px;
     height: 550px;
     max-width: 760px;
-    background-color: burlywood;
+    background-color: white;
     box-shadow:10px 5px 5px rgb(175 175 175 / 0.2);
 }
 
 .text-box div:first-child {
     padding: 15px 25px 0px 25px;
     font-size: 3rem;
+    font-family: 'playfair-display', serif;
 }
 
 .text-box div:nth-child(2) {
@@ -87,7 +118,10 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 main h1 {
+    margin-bottom: 15px;
+    margin-top: 100px;
     font-size: 3rem;
+    font-family: 'playfair-display', serif;
 }
 
 main {
@@ -154,6 +188,7 @@ main {
     padding-left: 25px;
     padding-top: 10px;
     font-size: 1.8rem;
+    font-family: 'playfair-display', serif;
 }
 
 .project-description {
@@ -181,13 +216,19 @@ footer {
 .footer-picture {
     width: 700px;
     height: 500px;
-    background-color: brown;
     margin: 50px;
+}
+
+.footer-picture img {
+    width: 700px;
+    height: 500px;
+    object-fit: cover;
 }
 
 .footer-contact {
     font-size: 3rem;
     margin-bottom: 25px;
+    font-family: 'playfair-display', serif;
 }
 
 .footer-comment, .footer-address-bottom {
