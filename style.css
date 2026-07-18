@@ -1,0 +1,78 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+*:not(dialog) {
+    margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+body {
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+    display: block;
+    max-width: 100%;
+}
+
+input, button, textarea, select {
+    font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+}
+
+p {
+    text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+}
+
+#root, #__next {
+    isolation: isolate;
+}
+
+.diagonal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 0.02px;
+    min-height: 700px;
+    background:linear-gradient(350deg, white, white 35%, rgb(175, 175, 175) 36%, #088FB0 36%, #088FB0);
+}
+
+.picture {
+    z-index: 1;
+    min-height: 600px;
+    width: 500px;
+    background-color: violet;
+}
+
+.text-box {
+    display: grid;
+    flex-direction: column;
+    grid-template-rows: 1fr 6fr;
+    margin-left: -10px;
+    height: 550px;
+    max-width: 750px;
+    background-color: burlywood;
+}
+
+.text-box div:first-child {
+    padding: 15px 25px 0px 25px;
+    font-size: 3rem;
+}
+
+.text-box div:nth-child(2) {
+    padding: 25px;
+    font-size: 1.5rem;
+}
