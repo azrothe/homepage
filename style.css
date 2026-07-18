@@ -47,7 +47,7 @@ h1, h2, h3, h4, h5, h6 {
     justify-content: center;
     padding-top: 0.02px;
     min-height: 700px;
-    background:linear-gradient(350deg, white, white 35%, rgb(175, 175, 175) 36%, #088FB0 36%, #088FB0);
+    background:linear-gradient(350deg, white, white 35%, rgb(175 175 175 / 0.5) 36%, #088FB0 36%, #088FB0);
 }
 
 .picture {
@@ -55,6 +55,7 @@ h1, h2, h3, h4, h5, h6 {
     min-height: 600px;
     width: 500px;
     background-color: violet;
+    box-shadow:10px 5px 5px rgb(175 175 175 / 0.2);
 }
 
 .text-box {
@@ -63,8 +64,9 @@ h1, h2, h3, h4, h5, h6 {
     grid-template-rows: 1fr 6fr;
     margin-left: -10px;
     height: 550px;
-    max-width: 750px;
+    max-width: 760px;
     background-color: burlywood;
+    box-shadow:10px 5px 5px rgb(175 175 175 / 0.2);
 }
 
 .text-box div:first-child {
@@ -75,4 +77,86 @@ h1, h2, h3, h4, h5, h6 {
 .text-box div:nth-child(2) {
     padding: 25px;
     font-size: 1.5rem;
+}
+
+.header-container {
+    width: 1250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+main h1 {
+    font-size: 3rem;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-container {
+    width: 1250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.cards {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-content: start;
+}
+
+.card {
+    display: grid;
+    grid-template-rows: 3fr 2fr;
+    box-shadow:10px 5px 5px rgb(175 175 175 / 0.2);
+    width: 360px;
+    height: 500px;
+    margin-bottom: 50px;
+}
+
+.card:first-child .project-screenshot {
+    background-color: #7C75CA;
+}
+
+.card:nth-child(2) .project-screenshot {
+    background-color: #D88F39;
+}
+
+.card:nth-child(3) .project-screenshot {
+    background-color: #5E8F4D;
+}
+
+.card:nth-child(4) .project-screenshot {
+    background-color: #CA7599;
+}
+
+.card:nth-child(5) .project-screenshot {
+    background-color: #4692D9;
+}
+
+.card:nth-child(6) .project-screenshot {
+    background-color: #C363B4;
+}
+
+.project-screenshot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 3rem;
+}
+
+.project-name {
+    padding-left: 25px;
+    padding-top: 10px;
+    font-size: 1.8rem;
+}
+
+.project-description {
+    padding-left: 25px;
+    padding-top: 15px;
 }
