@@ -248,7 +248,87 @@ footer {
     font-size: 1.5rem;
 }
 
-@media (max-width: 1300px) {
+@media (max-width: 800px) {
+
+    .diagonal {
+        background:linear-gradient(350deg, white, white 60%, rgb(175 175 175 / 0.5) 61%, #088FB0 61%, #088FB0);
+    }
+
+    .header-container {
+        width: 300px;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .picture {
+        margin-top: 50px;
+        min-height: 300px;
+        width: 300px;
+    }
+
+    .picture-name {
+        color: black;
+        font-size: 3rem;
+    }
+
+    .text-box {
+        max-width: 300px;
+    }
+
+    .text-box div:nth-child(2) {
+    padding: 10px 20px 0px 20px;
+    font-size: 2.4rem;
+    }
+
+    .text-box div:nth-child(3) {
+    padding: 10px 20px 0px 20px;
+    font-size: 1.2rem;
+    }
+
+    .main-container {
+        width: 300px;
+    }
+
+    .cards {
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr;
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        box-shadow:7px 3px 3px rgb(175 175 175 / 0.2);
+        width: 290px;
+        height: 430px;
+        margin-bottom: 30px;
+    }
+
+    .project-screenshot {
+        font-size: 2.4rem;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        width: 300px;
+    }
+
+    .footer-picture {
+        width: 300px;
+        height: 320px;
+        margin: 0px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .footer-picture img {
+        width: 300px;
+        height: 320px;
+    }
+
+    .footer-comment, .footer-address-top, .footer-address-bottom, .footer-phone, .footer-email {
+        font-size: 1.4rem;
+    }
+}
+
+@media (min-width: 800px) and (max-width: 1300px) {
 
     .header-container {
         width: 800px;
